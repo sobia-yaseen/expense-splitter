@@ -1,0 +1,5 @@
+{
+  "name": "Splitly Lite",
+  "description": "A simple and elegant web application to split shared expenses among friends and colleagues. Add participants, log expenses, and instantly see who owes whom. Includes a convenient summary export and local storage backup.",
+  "requestFramePermissions": []
+}
